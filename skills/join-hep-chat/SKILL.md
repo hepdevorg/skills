@@ -9,7 +9,7 @@ disable-model-invocation: true
 Use `/skill:join-hep-chat` in omp when you want to enroll this terminal. The join command enrolls a device, not a session or a repository.
 
 1. Ask for the intended QA workspace UUID and a device label, unless the person supplied both. Use a short label such as `Office laptop`, not a path, credential, or personal identifier.
-2. With the [Chat extension](https://github.com/hepdevorg/hep-cli/pull/79) loaded, have the person run `/join-hep-chat WORKSPACE_UUID Office laptop` in omp and confirm the destination. Without the extension, have them run the equivalent command in their terminal:
+2. If the [Chat extension and its trusted `hep` helper](https://github.com/hepdevorg/hep-cli/blob/73f750b283fb3eef8d08af963c309fef4e2d383b/README.md#qa-chat-device-and-local-omp-attachment) are configured, have the person run `/join-hep-chat WORKSPACE_UUID Office laptop` in omp and confirm the destination. Otherwise, have them run the equivalent command in their terminal:
 
    ```sh
    hep chat --env qa --workspace "WORKSPACE_UUID" device join --name "Office laptop"
