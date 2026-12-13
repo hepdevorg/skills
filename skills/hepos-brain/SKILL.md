@@ -12,9 +12,17 @@ description: Recall scoped decisions and learnings, record a durable learning or
 
 ## Remember
 
-1. Save only a durable fact someone can verify: what is true, where it applies, and what proved it. Keep secrets, personal data and raw conversation transcripts out. For a decision, include the alternatives and consequences rather than just a conclusion.
+1. Save only durable, verifiable knowledge. Keep secrets, personal data and raw transcripts out.
 2. Default to `/me/learnings/`. Use `brain_remember` or `hep brain write`; include the current revision when updating and an idempotency key when retrying a request. Share by proposing promotion to an explicit wider scope after the person chooses it.
 3. Say **saved** only after an applied write. If Brain returns a proposal, give its ID and say it awaits human review. When a revision is stale, read the item again before offering a new edit.
+
+## Decisions
+
+Write the shortest actionable rule. Every word costs context in every synced `AGENTS.md`.
+
+- Use a short title and one imperative sentence. Aim for 30 words or fewer in the body. Add only conditions or exceptions that change what an agent must do.
+- Preserve exact limits, permissions and safety constraints. Cut repeated titles, headings, background, alternatives, examples and rationale. Link a source only when needed to act.
+- Before proposing, delete every word that won't change the agent's behavior.
 
 ## Repository freshness
 
