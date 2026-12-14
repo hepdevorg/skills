@@ -18,11 +18,12 @@ description: Recall scoped decisions and learnings, record a durable learning or
 
 ## Decisions
 
-Write the shortest actionable rule. Every word costs context in every synced `AGENTS.md`.
+Write for someone who reads the decision in `AGENTS.md` without the original discussion.
 
-- Use a short title and one imperative sentence. Aim for 30 words or fewer in the body. Add only conditions or exceptions that change what an agent must do.
-- Preserve exact limits, permissions and safety constraints. Cut repeated titles, headings, background, alternatives, examples and rationale. Link a source only when needed to act.
-- Before proposing, delete every word that won't change the agent's behavior.
+- Name the choice in the title. Lead with what to do and when. Explain the reason when it helps readers judge a trade-off or avoid a likely mistake.
+- Keep simple rules to a sentence. For a policy with distinct cases, use short paragraphs or bullets. Give one concrete example where the boundary is easy to miss.
+- Preserve exact limits, permissions, exceptions, safety constraints and required follow-up. Use only supported facts. Cut repetition and meeting history.
+- Before proposing, check: could a new contributor apply the rule to a real case and tell when a different action is required?
 
 ## Repository freshness
 
