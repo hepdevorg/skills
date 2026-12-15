@@ -8,6 +8,6 @@ a pinned commit of this repository, so `/plugin update hep@hepos` brings the mat
 
 | Skill | Teaches |
 |---|---|
-| [hepos-brain](skills/hepos-brain/SKILL.md) | Recalling scoped decisions and learnings, recording new ones, refreshing Brain-managed instructions |
+| [hepos-brain](skills/hepos-brain/SKILL.md) | Recalling and recording decisions and learnings, revising pending proposals, refreshing Brain-managed instructions |
 
 MIT licensed.
