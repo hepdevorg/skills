@@ -10,7 +10,7 @@ OpenCode, Kiro and Antigravity name it `hep-<name>` (`hep-qa-<name>` in the QA p
 
 | Skill | Teaches |
 |---|---|
-| [hepos-brain](skills/hepos-brain/SKILL.md) | Recalling and recording decisions and learnings, revising pending proposals, refreshing Brain-managed instructions |
+| [hepos-brain](skills/hepos-brain/SKILL.md) | Finding applicable guidance, comparing and capturing shared knowledge, verifying outcomes, inspecting activity, correcting claims and refreshing repository instructions |
 | [hepos-workspace](skills/hepos-workspace/SKILL.md) | Signing in, choosing the workspace, product access denials, scoped keys for CI, hep's exit codes |
 | [hepos-gateway](skills/hepos-gateway/SKILL.md) | Gateway models in each harness, model refresh, direct Claude Code sessions, provider credentials (BYOK), key mode |
 | [hepos-mcp](skills/hepos-mcp/SKILL.md) | The workspace's MCP tools through hepm: signing in, refused calls, connecting accounts |
