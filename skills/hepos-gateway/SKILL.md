@@ -12,13 +12,21 @@ which passes its arguments to `claude` and has no environment.
 
 ## Check
 
-Run `hep status --json`. In `gateway.installs[]`, the entry whose `harness` is this harness (`claude-code`,
-`omp`, `pi`, `opencode`, `codex`) shows the install, its `sign_in` (`signed_in`, `how`, `error`) and
-`sign_in.models` (`ok`, `count`, `error`). No entry: install it (below). `signed_in` false: give the
-person the `how`. `models.ok` false: show `models.error`; a refused sign-in is `hep login`, and a
-missing product is the workspace's (`hep workspaces list --json`).
+Use `hep doctor --harness <id> --env <env> --json` where supported. Otherwise check
+`gateway.installs[]` in `hep status --json` for this harness and, in omp, its active profile.
+A missing install means offer a preview. A harness's last sign-in report and model count are
+historical, not proof of the current provider, workspace or a working turn. Check the selection
+inside the harness. Codex 0.166+ owns its sign-in; check `/status` there.
+
+A pending catalog or a network failure is not a sign-out. For a rejected credential, follow
+`sign_in.how` for that connection. Check denied product access separately. For
+`provider_subscription_extra_usage_required`, explain that the Claude subscription requires
+extra usage for this request. Offer the account's usage settings or a workspace admin's help
+selecting another authorized source. Do not change credentials, retry inference or switch models.
 
 ## Install or repair
+
+Show the preview first. Confirm the environment, scope, target profile and changes before `--yes`.
 
 ```sh
 hep install gateway --harness <id> --dry-run   # preview, redacted
@@ -37,7 +45,9 @@ Restart the harness afterwards. `hep uninstall gateway --harness <id>` restores 
 | OpenCode | `<provider>/<model>`, listed live; sign in with `/connect` | Nothing |
 | Codex | `codex --profile <provider>`, or plain `codex` after an install with `--make-default` | Nothing: Codex reads the Gateway's catalog |
 
-Kiro and Antigravity keep their own models: hep cannot point them at the Gateway.
+Kiro, Cursor CLI and the Antigravity App and IDE keep their own models: hep has no Gateway install for
+them. Antigravity CLI can use the Gateway, but hep does not write that either: the person sets it up with a
+workspace key, as the Antigravity plugin's Setup skill describes. That has been checked on QA only.
 
 The provider is `hep`, in QA `hep-qa-infra`. A model the workspace has not enabled does not exist for
 the person: an owner or admin enables it in the Gateway console, `https://app.llm.hep.dev` (QA:
