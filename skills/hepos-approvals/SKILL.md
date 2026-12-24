@@ -65,6 +65,7 @@ hep approvals capture ... --before http://127.0.0.1:<port>/<page> \
 ```
 
 - The letters go in order from A to F. Reviewers see the same ones.
+- `--option` needs hep 0.1.27 or later. On `unknown flag: --option`, upgrade hep.
 - `--label` names the design in words a reviewer would use: it is on the button they press.
 - `--description` says what they gain and give up. Put your recommendation there, on one option.
 - `--mockup-after` is that design's [mockup](#mockups) directory.
