@@ -3,7 +3,7 @@
 Agent skills that teach coding agents to use hepos products.
 
 Each skill lives in `skills/<name>/SKILL.md`. They ship as built-in skills of the `hep` plugin
-([hepdevorg/hep-plugin](https://github.com/hepdevorg/hep-plugin)) in every harness it supports: each
+([hepdevorg/hep-plugins](https://github.com/hepdevorg/hep-plugins)) in every harness it supports: each
 plugin release vendors a pinned commit of this repository, so updating the plugin brings the matching
 skill set. Claude Code shows a skill as `/hep:hepos-<name>` and Codex as `$hep:hepos-<name>`; omp, Pi,
 OpenCode, Kiro and Antigravity name it `hep-<name>` (`hep-qa-<name>` in the QA plugin).
