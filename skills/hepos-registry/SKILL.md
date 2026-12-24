@@ -1,6 +1,7 @@
 ---
 name: hepos-registry
 description: Finding, installing and publishing agent skills and agents through the hepos Registry. Use when the person wants a skill or agent the workspace approved, wants an installed one updated or removed, a project should pin one for everyone, or a workspace owner or admin publishes a new skill version.
+metadata: {"internal": "true"}
 ---
 
 # hepos Registry
