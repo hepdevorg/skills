@@ -15,7 +15,7 @@ OpenCode, Kiro and Antigravity name it `hep-<name>` (`hep-qa-<name>` in the QA p
 | [hepos-gateway](skills/hepos-gateway/SKILL.md) | Gateway models in each harness, model refresh, direct Claude Code sessions, provider credentials (BYOK), key mode |
 | [hepos-mcp](skills/hepos-mcp/SKILL.md) | The workspace's MCP tools through hepm: signing in, refused calls, connecting accounts |
 | [hepos-registry](skills/hepos-registry/SKILL.md) | Finding, installing, updating and removing approved skills and agents for a person or a project, publishing a version |
-| [hepos-approvals](skills/hepos-approvals/SKILL.md) | Capturing a visual change, proposing it, waiting for and checking the approval, design choices |
+| [hepos-approvals](skills/hepos-approvals/SKILL.md) | Capturing a visual change of one or several screens, proposing it, waiting for and checking the approval, design choices |
 | [hepos-publish](skills/hepos-publish/SKILL.md) | Publishing documents, choosing who can open them, history and recovery |
 
 The skills describe the `hep` command of [hepdevorg/hep-cli](https://github.com/hepdevorg/hep-cli)
