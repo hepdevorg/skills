@@ -125,7 +125,7 @@ The answer is the next step of your work, not a report to pass on:
   asks something, reply on its note, answer in the summary of the next revision, or ask the person here if you can't go on.
 - **Rejected:** stop, and ask the person before proposing it again under a new ID.
 
-**Reply to every numbered note**, after you proposed the new version (hep 0.1.40 or later). The person sees each reply
+**Reply to every numbered note**, after you proposed the new version (hep 0.1.41 or later). The person sees each reply
 on the spot they pointed at, and can answer it there. `hep approvals answers` prints the command with the IDs:
 
 ```sh
