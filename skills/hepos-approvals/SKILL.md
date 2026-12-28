@@ -108,6 +108,9 @@ secret), and `--webhook <https URL>` has that URL called with each outcome. Use 
 their system asks for it. `hep approvals update <id>` changes either later without a new capture (hep
 0.1.43 or later).
 
+`hep approvals ignore <id>` (hep 0.1.49 or later) takes a proposal out of the person's own review queue, and
+`--undo` puts it back. Run it only when the person asks for that proposal: nothing tells them that you did.
+
 Either way the answer has the revision, its `verdict` and `console_url`: give the person the
 `console_url`. `--project <slug>` files it under a project (`hep approvals projects` or
 `approvals_list_projects` lists them); `--blocks <task>,…` links work it blocks.
